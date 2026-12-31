@@ -1,0 +1,22 @@
+{
+  "name": "magpie-middleware-bypassed-compat",
+  "version": "0.1.0",
+  "description": "Magpie gateway middleware that sanitizes OpenAI Chat Completions requests for api.bypassed.sh",
+  "type": "module",
+  "license": "MIT",
+  "author": "Kevin Cui <bh@bugs.cc>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BlackHole1/magpie-middleware-bypassed-compat.git"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-middleware",
+    "bypassed.sh",
+    "openai",
+    "popagent"
+  ],
+  "magpie": {
+    "middleware": "./bypassed-compat.middleware.js"
+  }
+}
